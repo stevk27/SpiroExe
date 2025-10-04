@@ -1,0 +1,14 @@
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\bin\Debug\net9.0\SpiroExe.exe
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\bin\Debug\net9.0\SpiroExe.deps.json
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\bin\Debug\net9.0\SpiroExe.runtimeconfig.json
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\bin\Debug\net9.0\SpiroExe.dll
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\bin\Debug\net9.0\SpiroExe.pdb
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\obj\Debug\net9.0\SpiroExe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\obj\Debug\net9.0\SpiroExe.AssemblyInfoInputs.cache
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\obj\Debug\net9.0\SpiroExe.AssemblyInfo.cs
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\obj\Debug\net9.0\SpiroExe.csproj.CoreCompileInputs.cache
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\obj\Debug\net9.0\SpiroExe.dll
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\obj\Debug\net9.0\refint\SpiroExe.dll
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\obj\Debug\net9.0\SpiroExe.pdb
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\obj\Debug\net9.0\SpiroExe.genruntimeconfig.cache
+C:\Users\DEVOPS\ChineSpiro\SpiroExe\obj\Debug\net9.0\ref\SpiroExe.dll
