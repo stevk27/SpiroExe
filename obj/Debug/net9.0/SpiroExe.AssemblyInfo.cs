@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SpiroExe")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a894b594d7a36a5949fe7f09fa3efd10e8f418f3")]
 [assembly: System.Reflection.AssemblyProductAttribute("SpiroExe")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SpiroExe")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -8,23 +8,23 @@
     "net9.0": []
   },
   "packageFolders": {
-    "C:\\Users\\DEVOPS\\.nuget\\packages\\": {},
+    "C:\\Users\\Steve.N\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\DEVOPS\\ChineSpiro\\SpiroExe\\SpiroExe.csproj",
+      "projectUniqueName": "C:\\Users\\Steve.N\\SpiroExe\\SpiroExe.csproj",
       "projectName": "SpiroExe",
-      "projectPath": "C:\\Users\\DEVOPS\\ChineSpiro\\SpiroExe\\SpiroExe.csproj",
-      "packagesPath": "C:\\Users\\DEVOPS\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\DEVOPS\\ChineSpiro\\SpiroExe\\obj\\",
+      "projectPath": "C:\\Users\\Steve.N\\SpiroExe\\SpiroExe.csproj",
+      "packagesPath": "C:\\Users\\Steve.N\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Steve.N\\SpiroExe\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\DEVOPS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Steve.N\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -72,7 +72,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
